@@ -1,0 +1,16 @@
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+transformers==4.37.0
+datasets==2.17.0
+tokenizers==0.15.1
+numpy==1.26.3
+pandas==2.2.0
+scikit-learn==1.4.0
+scipy==1.12.0
+matplotlib==3.8.2
+seaborn==0.13.2
+tensorboard==2.15.2
+tqdm==4.66.1
+phe==1.5.0
+accelerate==0.26.1
